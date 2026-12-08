@@ -1,5 +1,6 @@
 /* Generated from tokens.json. DTCG 2025.10, aliases preserved for cascading. */
-:root {
+:root,
+.playground-shell {
   /* Primitive */
   --primitive-color-blue-500: #4D83FF;
   --primitive-color-blue-100: #EAF1FF;
@@ -36,9 +37,11 @@
   --semantic-color-border-subtle: var(--primitive-color-neutral-200);
   --semantic-color-focus-ring: var(--primitive-color-blue-500);
   --semantic-spacing-card: var(--primitive-space-400);
+  --semantic-spacing-alert: var(--semantic-spacing-card);
   --semantic-spacing-stack: var(--primitive-space-300);
   --semantic-spacing-micro: var(--primitive-space-200);
-  --semantic-radius-card: var(--primitive-radius-xl);
+  --semantic-radius-card: var(--primitive-radius-lg);
+  --semantic-radius-alert: var(--primitive-radius-md);
   --semantic-radius-control: var(--primitive-radius-lg);
   --semantic-type-body: var(--primitive-type-md);
   --semantic-type-label: var(--primitive-type-sm);
@@ -55,10 +58,12 @@
   --component-gift-search-widget-border: var(--semantic-color-border-subtle);
   --component-gift-search-widget-focus-ring: var(--semantic-color-focus-ring);
   --component-gift-search-widget-padding: var(--semantic-spacing-card);
+  --spacing-alert: var(--semantic-spacing-alert);
   --component-gift-search-widget-gap: var(--semantic-spacing-stack);
   --component-gift-search-widget-small-gap: var(--semantic-spacing-micro);
   --component-gift-search-widget-radius: var(--semantic-radius-card);
-  --component-gift-search-widget-button-radius: var(--semantic-radius-control);
+  --radius-button: var(--semantic-radius-card);
+  --radius-alert: var(--semantic-radius-alert);
   --component-gift-search-widget-font-body: var(--semantic-type-body);
   --component-gift-search-widget-font-label: var(--semantic-type-label);
 }
