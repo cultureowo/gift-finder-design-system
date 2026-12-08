@@ -1,0 +1,64 @@
+/* Generated from tokens.json. DTCG 2025.10, aliases preserved for cascading. */
+:root {
+  /* Primitive */
+  --primitive-color-blue-500: #4D83FF;
+  --primitive-color-blue-100: #EAF1FF;
+  --primitive-color-violet-500: #A67BF8;
+  --primitive-color-violet-100: #EFE8FF;
+  --primitive-color-neutral-0: #FFFFFF;
+  --primitive-color-neutral-50: #F7F8FB;
+  --primitive-color-neutral-200: #D9E0EC;
+  --primitive-color-neutral-500: #697184;
+  --primitive-color-neutral-900: #20243A;
+  --primitive-color-info-500: #4686EE;
+  --primitive-color-info-100: #EAF2FF;
+  --primitive-space-100: 4px;
+  --primitive-space-200: 8px;
+  --primitive-space-300: 12px;
+  --primitive-space-400: 16px;
+  --primitive-space-500: 24px;
+  --primitive-radius-md: 12px;
+  --primitive-radius-lg: 16px;
+  --primitive-radius-xl: 20px;
+  --primitive-type-sm: 12px;
+  --primitive-type-md: 14px;
+  --primitive-type-lg: 16px;
+  /* Semantic */
+  --semantic-color-action-primary: var(--primitive-color-blue-500);
+  --semantic-color-action-secondary: var(--primitive-color-violet-500);
+  --semantic-color-action-disabled: var(--primitive-color-neutral-200);
+  --semantic-color-surface-card: var(--primitive-color-neutral-0);
+  --semantic-color-surface-page: var(--primitive-color-neutral-50);
+  --semantic-color-surface-feedback: var(--primitive-color-info-100);
+  --semantic-color-text-primary: var(--primitive-color-neutral-900);
+  --semantic-color-text-secondary: var(--primitive-color-neutral-500);
+  --semantic-color-feedback-info: var(--primitive-color-info-500);
+  --semantic-color-border-subtle: var(--primitive-color-neutral-200);
+  --semantic-color-focus-ring: var(--primitive-color-blue-500);
+  --semantic-spacing-card: var(--primitive-space-400);
+  --semantic-spacing-stack: var(--primitive-space-300);
+  --semantic-spacing-micro: var(--primitive-space-200);
+  --semantic-radius-card: var(--primitive-radius-xl);
+  --semantic-radius-control: var(--primitive-radius-lg);
+  --semantic-type-body: var(--primitive-type-md);
+  --semantic-type-label: var(--primitive-type-sm);
+  /* Component */
+  --component-gift-search-widget-surface: var(--semantic-color-surface-card);
+  --component-gift-search-widget-page-surface: var(--semantic-color-surface-page);
+  --component-gift-search-widget-text: var(--semantic-color-text-primary);
+  --component-gift-search-widget-muted-text: var(--semantic-color-text-secondary);
+  --component-gift-search-widget-action-start: var(--semantic-color-action-primary);
+  --component-gift-search-widget-action-end: var(--semantic-color-action-secondary);
+  --component-gift-search-widget-action-disabled: var(--semantic-color-action-disabled);
+  --component-gift-search-widget-alert-surface: var(--semantic-color-surface-feedback);
+  --component-gift-search-widget-alert-icon: var(--semantic-color-feedback-info);
+  --component-gift-search-widget-border: var(--semantic-color-border-subtle);
+  --component-gift-search-widget-focus-ring: var(--semantic-color-focus-ring);
+  --component-gift-search-widget-padding: var(--semantic-spacing-card);
+  --component-gift-search-widget-gap: var(--semantic-spacing-stack);
+  --component-gift-search-widget-small-gap: var(--semantic-spacing-micro);
+  --component-gift-search-widget-radius: var(--semantic-radius-card);
+  --component-gift-search-widget-button-radius: var(--semantic-radius-control);
+  --component-gift-search-widget-font-body: var(--semantic-type-body);
+  --component-gift-search-widget-font-label: var(--semantic-type-label);
+}
