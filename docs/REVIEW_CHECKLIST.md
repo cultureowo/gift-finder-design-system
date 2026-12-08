@@ -10,5 +10,6 @@
 
 - [ ] Confirm JSON and CSS aliases resolve consistently through Primitive → Semantic → Component.
 - [ ] Confirm the native CTA and handler share their disabled condition, and Back to quiz retains the global `isDisabled` contract.
+- [ ] In fallback, toggle `isDisabled` on and confirm Back to quiz is disabled. Toggle it off and confirm keyboard activation produces one `onBack()` event and one `onStatusChange("default")` event.
 - [ ] Confirm the public props, callback events and non-fallback states behave as documented.
 - [ ] Review the build, TypeScript and [Design QA](DESIGN_QA.md) regression results before approving.
