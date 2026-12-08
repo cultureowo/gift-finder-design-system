@@ -1,9 +1,11 @@
-# Gift Finder · Lab 21 · Task 3 — Storybook-style Playground
+# Gift Finder · Lab 21 — GiftSearchWidget
+
+Gift Finder presents its gift-search UI as a controlled React + TypeScript component. The Storybook-style Playground is an interactive Vite page for testing the component in isolation.
 
 ## Contents
 - `src/GiftSearchWidget.tsx` — standalone strictly typed component with the exact Props API from Lab 21 Task 2.
 - `src/StorybookPlayground.tsx` — live Controls, five width presets, slider, Actions Log and token cascade control.
-- `src/tokens.css` and `tokens.json` — unchanged source tokens from Task 1 (58 DTCG tokens).
+- `src/tokens.css` and `tokens.json` — CSS and DTCG token sources with shared aliases for alert padding and button and alert radii.
 - `tailwind.config.cjs` — same Tailwind CSS v3 mapping from Task 1.
 - `src/playground.css` — stylesheet for playground shell and UI, uses widget component token chain.
 
@@ -14,6 +16,22 @@ npm install
 npm run dev
 ```
 Open the local URL shown by Vite. For production build: `npm run build`.
+
+Run `npx tsc --noEmit` for a separate TypeScript check.
+
+## Release and review
+
+- [Component release note v1.0](CHANGELOG.md)
+- [Change request GF-CR-001](docs/CHANGE_REQUEST.md)
+- [Design QA cases GF-DQA-01–06](docs/DESIGN_QA.md)
+- [Defects GF-BUG-01–03](docs/BUG_REPORTS.md)
+- [Design Review and Code Review checklists](docs/REVIEW_CHECKLIST.md)
+
+## Quick Playground demo
+
+1. Select **Mobile P Stress (288px)** and **fallback**. Check that the search button is disabled.
+2. Enable **Demo transitions**, then use Tab to focus the quiz return button and press Enter. The widget returns to **default**, and Actions Log records `onBack()`.
+3. Select **error** and enter a long `helperText`. Check that the alert wraps within the widget.
 
 ## Publishing
 Import the folder or Git repository into StackBlitz, or push to GitHub and deploy to Vercel/Netlify. Do **not** cite a local URL as the public submission. Share the *actual* published URL only after testing it while logged out.

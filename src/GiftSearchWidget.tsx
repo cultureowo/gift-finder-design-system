@@ -44,11 +44,12 @@ export function GiftSearchWidget({status,buttonLabel='Знайти подару�
   const showAlert=status==='error'||isFinal;
   const headline=errorTitle || (isFinal?'Не вдалося завантажити подарунки':'Не вдалося підключитися');
   const description=helperText || (isFinal?'Ми не змогли відновити з’єднання. Твої відповіді збережено.':'З’єднання тимчасово перервано. Спробуємо ще раз.');
-  const requestSearch=()=>{if(isDisabled||isBusy)return;onSearch();onStatusChange?.('loading')};
+  const searchDisabled=isDisabled||isBusy||isFinal;
+  const requestSearch=()=>{if(searchDisabled)return;onSearch();onStatusChange?.('loading')};
   const requestRetry=()=>{if(isDisabled||isBusy||isFinal)return;onRetry();onStatusChange?.('retry')};
   const requestBack=()=>{if(isDisabled)return;onBack();onStatusChange?.('default')};
   return <section aria-label="Пошук подарунків" className="gift-widget" data-status={status}>
-    <button className="gift-cta" type="button" onClick={requestSearch} disabled={isDisabled||isBusy||isFinal}>
+    <button className="gift-cta" type="button" onClick={requestSearch} disabled={searchDisabled}>
       {isBusy?<LoaderCircle size={16} className="animate-spin" aria-hidden="true"/>:null}
       <span className="min-w-0 break-words">{status==='loading'?'Шукаємо подарунки...':buttonLabel}</span>
       {status==='default'?<Sparkles size={15} aria-hidden="true"/>:null}
