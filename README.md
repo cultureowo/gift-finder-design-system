@@ -27,6 +27,12 @@ Run `npx tsc --noEmit` for a separate TypeScript check.
 - [Defects GF-BUG-01–03](docs/BUG_REPORTS.md)
 - [Design Review and Code Review checklists](docs/REVIEW_CHECKLIST.md)
 
+## Quick Playground demo
+
+1. Select **Mobile P Stress (288px)** and **fallback**. Check that the search button is disabled.
+2. Enable **Demo transitions**, then use Tab to focus the quiz return button and press Enter. The widget returns to **default**, and Actions Log records `onBack()`.
+3. Select **error** and enter a long `helperText`. Check that the alert wraps within the widget.
+
 ## Publishing
 Import the folder or Git repository into StackBlitz, or push to GitHub and deploy to Vercel/Netlify. Do **not** cite a local URL as the public submission. Share the *actual* published URL only after testing it while logged out.
 
