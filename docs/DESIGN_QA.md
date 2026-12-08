@@ -13,6 +13,8 @@ Use the [Storybook-style Playground](../README.md#run). Start with `retryCount=2
 
 ## Regression results
 
+When checking responsive fit, compare the widget edges with the selected Canvas container. The Canvas can scroll horizontally for wider presets. Clear Actions Log before testing each callback so earlier entries cannot be mistaken for new events.
+
 All six cases passed in Chrome headless using DevTools Protocol against the Vite Playground. The browser checks exercised all 25 state and container combinations, computed spacing and radii, callback logs, retry progress semantics, a 100-character unbroken helper message, the primitive color toggle, and keyboard focus and activation in fallback. The 288 px fallback screenshot was also visually inspected.
 
 `npm run build` and `npx --no-install tsc --noEmit` passed. The project has no automated test script or checked-in test suite.
